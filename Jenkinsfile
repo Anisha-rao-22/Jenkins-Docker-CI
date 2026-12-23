@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat '-m py_compile app.py'
+                bat 'py_compile app.py'
             }
         }
 
